@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Scientific Calculator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <header>
+
+    <div class="school">
+      Bori General Secondary School
+    </div>
+
+    <h1>Scientific Calculator</h1>
+
+    <p class="subtitle">
+    </p>
+
+  </header>
+
+  <div class="calculator">
+    <div class="display">
+
+      <div id="history">
+      </div>
+
+      <div id="screen">
+        0
+      </div>
+
+    </div>
+    <div class="buttons">
+      <button class="function" onclick="append('sin(')">sin</button>
+
+      <button class="function" onclick="append('cos(')">cos</button>
+
+      <button class="function" onclick="append('tan(')">tan</button>
+
+      <button class="function" onclick="append('log(')">log</button>
+
+      <button class="function" onclick="append('ln(')">ln</button>
+
+      <!-- Row 2 -->
+      <button class="function" onclick="append('sqrt(')">√</button>
+
+      <button class="function" onclick="append('Math.PI')">π</button>
+
+      <button class="function" onclick="append('Math.E')">e</button>
+
+      <button class="function" onclick="append('^')">^</button>
+
+      <button class="function" onclick="append('!')">n!</button>
+
+      <!-- Row 3 -->
+      <button class="operator" onclick="clearScreen()">AC</button>
+
+      <button class="operator" onclick="deleteLast()">⌫</button>
+
+      <button class="operator" onclick="append('%')">%</button>
+
+      <button class="operator" onclick="append('/')">÷</button>
+
+      <button class="operator" onclick="append('*')">×</button>
+
+      <!-- Row 4 -->
+      <button onclick="append('7')">7</button>
+
+      <button onclick="append('8')">8</button>
+
+      <button onclick="append('9')">9</button>
+
+      <button class="operator" onclick="append('-')">−</button>
+
+      <button class="operator" onclick="append('+')">+</button>
+
+      <!-- Row 5 -->
+      <button onclick="append('4')">4</button>
+
+      <button onclick="append('5')">5</button>
+
+      <button onclick="append('6')">6</button>
+
+      <button onclick="append('(')">(</button>
+
+      <button onclick="append(')')">)</button>
+
+      <!-- Row 6 -->
+      <button onclick="append('1')">1</button>
+
+      <button onclick="append('2')">2</button>
+
+      <button onclick="append('3')">3</button>
+
+      <button onclick="append('.')">.</button>
+
+      <button class="equal" onclick="calculate()">=</button>
+
+      <!-- Row 7 -->
+      <button class="zero" onclick="append('0')">0</button>
+
+    </div>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
